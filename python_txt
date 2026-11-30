@@ -33,4 +33,5 @@ fruits = {
 print(fruits)
 
 # Checking data type
-x = 5
+x = 
+print(type(x))
