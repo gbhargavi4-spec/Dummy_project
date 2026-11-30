@@ -31,3 +31,5 @@ fruits = {
   "name": "apple"
 }   
 print(fruits)
+
+# Checking data type
