@@ -27,3 +27,6 @@ fruits = {"apple", "banana", "cherry"}
 print(fruits)
 
 #dictionary
+fruits = {
+  "name": "apple"
+}   
