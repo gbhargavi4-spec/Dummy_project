@@ -21,3 +21,6 @@ print(fruits)
 #tuples
 fruits = ("apple", "banana", "cherry")
 print(fruits)
+
+#set 
+fruits = {"apple", "banana", "cherry"}
