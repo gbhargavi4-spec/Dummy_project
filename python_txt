@@ -1,6 +1,6 @@
-int a=10;
-int b=20;
-int c=30;
+a=10;
+b=20;
+c=30;
 print(a+b+c)
 
 #program
@@ -12,3 +12,4 @@ print(a+b)
 name = "Bhargavi"
 age = 24
 course="Python"
+print("My name is", name, "and I am", age, "years old. I am learning", course)
