@@ -35,3 +35,5 @@ print(fruits)
 # Checking data type
 x = 
 print(type(x))
+
+#Accessing values
