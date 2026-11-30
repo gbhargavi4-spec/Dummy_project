@@ -45,4 +45,5 @@ fruits = {
     "name": "apple"
 }
 fruits["color"] = "red"
+print(fruits)
     
