@@ -38,3 +38,4 @@ print(type(x))
 
 #Accessing values
 fruits = ["apple", "banana", "cherry"]
+print(fruits[1])
