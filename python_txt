@@ -33,7 +33,7 @@ fruits = {
 print(fruits)
 
 # Checking data type
-x = 
+x = 10
 print(type(x))
 
 #Accessing values
