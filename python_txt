@@ -42,3 +42,5 @@ print(fruits[1])
 
 #Adding a new key-value pair
 fruits = {
+    "name": "apple"
+    
