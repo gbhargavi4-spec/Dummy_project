@@ -13,3 +13,6 @@ name = "Bhargavi"
 age = 24
 course="Python"
 print("My name is", name, "and I am", age, "years old. I am learning", course)
+
+#list
+fruits =["apple", "banana", "cherry"]
