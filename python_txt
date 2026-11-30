@@ -7,3 +7,7 @@ print(a+b+c)
 a= "Hello"
 b="python"
 print(a+b)
+
+#string
+name = "Bhargavi"
+age = 24
